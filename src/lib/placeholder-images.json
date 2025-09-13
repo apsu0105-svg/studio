@@ -1,3 +1,65 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A vibrant image of people collaborating and studying together.",
+      "imageUrl": "https://picsum.photos/seed/focus1/1200/800",
+      "imageHint": "collaboration study"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Avatar for Alex",
+      "imageUrl": "https://picsum.photos/seed/alex/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Avatar for Maria",
+      "imageUrl": "https://picsum.photos/seed/maria/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Avatar for Kenji",
+      "imageUrl": "https://picsum.photos/seed/kenji/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-4",
+      "description": "Avatar for Sarah",
+      "imageUrl": "https://picsum.photos/seed/sarah/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "profile-main",
+      "description": "Main profile picture for the user",
+      "imageUrl": "https://picsum.photos/seed/main-user/200/200",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "explore-math",
+      "description": "Image for mathematics study topic",
+      "imageUrl": "https://picsum.photos/seed/math/400/300",
+      "imageHint": "chalkboard equations"
+    },
+    {
+      "id": "explore-code",
+      "description": "Image for programming study topic",
+      "imageUrl": "https://picsum.photos/seed/code/400/300",
+      "imageHint": "laptop code"
+    },
+    {
+      "id": "explore-writing",
+      "description": "Image for writing study topic",
+      "imageUrl": "https://picsum.photos/seed/writing/400/300",
+      "imageHint": "notebook pen"
+    },
+    {
+      "id": "explore-language",
+      "description": "Image for language learning topic",
+      "imageUrl": "https://picsum.photos/seed/language/400/300",
+      "imageHint": "books world"
+    }
+  ]
 }
