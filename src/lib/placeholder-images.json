@@ -5,13 +5,13 @@
       "id": "hero-image",
       "description": "A vibrant image of people collaborating and studying together.",
       "imageUrl": "https://picsum.photos/seed/focus1/1200/800",
-      "imageHint": "collaboration study"
+      "imageHint": "blue team"
     },
     {
       "id": "avatar-1",
       "description": "Avatar for Alex",
       "imageUrl": "https://picsum.photos/seed/studying/100/100",
-      "imageHint": "person studying"
+      "imageHint": "blue team"
     },
     {
       "id": "avatar-2",
@@ -35,7 +35,7 @@
       "id": "profile-main",
       "description": "Main profile picture for the user",
       "imageUrl": "https://picsum.photos/seed/studying/200/200",
-      "imageHint": "person studying"
+      "imageHint": "blue team"
     },
     {
       "id": "explore-math",
