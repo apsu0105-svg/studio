@@ -49,7 +49,7 @@ export default function ProfilePage() {
           <CardContent className="p-6 flex flex-col md:flex-row items-center gap-6">
             <div className="relative">
               <Avatar className="h-32 w-32 border-2 border-primary">
-                {profileImage && <AvatarImage src={profileImage.imageUrl} alt="User Profile" data-ai-hint="person portrait" />}
+                {profileImage && <AvatarImage src={profileImage.imageUrl} alt="User Profile" data-ai-hint={profileImage.imageHint} />}
                 <AvatarFallback>A</AvatarFallback>
               </Avatar>
               <Button size="icon" variant="secondary" className="absolute bottom-0 right-0 rounded-full h-8 w-8">

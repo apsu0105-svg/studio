@@ -10,8 +10,8 @@
     {
       "id": "avatar-1",
       "description": "Avatar for Alex",
-      "imageUrl": "https://picsum.photos/seed/alex/100/100",
-      "imageHint": "person portrait"
+      "imageUrl": "https://picsum.photos/seed/group-study/100/100",
+      "imageHint": "group study"
     },
     {
       "id": "avatar-2",
@@ -34,8 +34,8 @@
     {
       "id": "profile-main",
       "description": "Main profile picture for the user",
-      "imageUrl": "https://picsum.photos/seed/main-user/200/200",
-      "imageHint": "person portrait"
+      "imageUrl": "https://picsum.photos/seed/group-study/200/200",
+      "imageHint": "group study"
     },
     {
       "id": "explore-math",
